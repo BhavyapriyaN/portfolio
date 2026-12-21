@@ -170,7 +170,7 @@ export const certifications = [
   {
     org: 'Anthropic',
     name: 'Claude Certified Architect – Foundations',
-    date: 'Dec 2026',
+    date: 'Dec 2026 - Dec 2027',
     url: 'https://www.credly.com/badges/063c5678-8bb6-419b-a371-17e9a64b8f82/public_url',
   },
   {
