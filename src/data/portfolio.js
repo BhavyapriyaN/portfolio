@@ -168,6 +168,12 @@ export const projects = [
 
 export const certifications = [
   {
+    org: 'Anthropic',
+    name: 'Claude Certified Architect – Foundations',
+    date: 'Dec 2026',
+    url: 'https://www.credly.com/badges/063c5678-8bb6-419b-a371-17e9a64b8f82/public_url',
+  },
+  {
     org: 'Amazon Web Services',
     name: 'AWS Certified Solutions Architect – Associate (SAA-C03)',
     date: 'Feb 2024 – Feb 2027',
